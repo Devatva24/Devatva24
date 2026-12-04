@@ -20,6 +20,13 @@
 
 - **[LLM Router MCP](https://github.com/Devatva24/LLM-Router-MCP)** — MCP server that intelligently routes prompts across Gemini and Groq/Llama based on task intent (planning, codegen, testing, review), minimising token cost without sacrificing quality. Published as an npm package; integrates natively with Claude Desktop, Cursor, and VS Code.
 
+<p align="center">
+  <a href="https://mcprush.com/to/llm-router-mcp?ref=badge">
+    <img width="380" height="200" src="https://mcprush.com/badge/llm-router-mcp/card.svg" alt="LLM Router MCP server" />
+  </a>
+</p>
+
+
 - **[Splitr](https://github.com/Devatva24/Splitr)** — Full-stack expense splitting app built with React, TypeScript, and Supabase. Features a minimum-payment settlement algorithm, guest mode with automatic cloud migration on sign-up, UPI deep-link payments, and Row Level Security enforced at the database level. Deployed at [splitr-lyart.vercel.app](https://splitr-lyart.vercel.app).
 
 - **[Handwritten Equation Solver](https://github.com/Devatva24/Handwritten-Equation-Solver)** — Deep learning pipeline combining a CNN (96.97% character accuracy) with an RNN for sequence interpretation to recognise and solve handwritten mathematical equations from images. Served via a Streamlit web app with a live drawing canvas.
